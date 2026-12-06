@@ -1,4 +1,4 @@
-from agent.editor_agent import editor_agent
+from editor_agent import editor_agent
 from crewai.task import Task
 
 editor_task =Task(
