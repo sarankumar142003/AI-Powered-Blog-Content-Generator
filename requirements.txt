@@ -1,0 +1,4 @@
+crewai[litellm]
+crewai-tools
+streamlit
+python-dotenv
