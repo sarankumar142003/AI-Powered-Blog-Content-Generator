@@ -1,4 +1,4 @@
-from agent.writer_agent import writer_agent
+from writer_agent import writer_agent
 from crewai.task import Task
 
 writer_task=Task(
