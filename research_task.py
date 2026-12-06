@@ -1,4 +1,4 @@
-from agent.research_agent import research_agent
+from research_agent import research_agent
 from crewai.task import Task
 
 research_task=Task(
