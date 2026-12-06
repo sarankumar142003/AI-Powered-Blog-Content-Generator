@@ -15,12 +15,12 @@ def main(topic: str):
 # Streamlit application
 
 st.set_page_config(
-    page_title="AI Blog Writing Assistant",
+    page_title="AI-Powered-Blog-Content-Generator",
     page_icon="✍️",
     layout="wide"
 )
 
-st.title("✍️ AI Blog Writing Assistant")
+st.title("✍️ AI-Powered-Blog-Content-Generator")
 
 st.write(
     "Generate professional blog articles "
